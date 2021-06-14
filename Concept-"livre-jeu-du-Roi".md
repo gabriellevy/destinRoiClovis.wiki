@@ -1,0 +1,14 @@
+On prend une situation historique réelle avec comme personnage centrale un Roi ou autre personnage historique important 👍 
+
+1. on le définit avec des traits de type Extremis plus d'autres supplémentaires adaptés à l'histoire qu'on beut raconter.
+
+2. On crée un tronc principal historique avec quelques objectifs historiques (max 5) à atteindre pour gagner. Ce tronc doit être réussi si on se contente de suivre l'histoire.
+
+3. Mais une fois ce tronc réussi on débloque le mode expérimental où on peut : 
+ * éditer (un peu) les caractéristique du perso principal et les objectifs à atteindre
+ * s'éloigner de la vraie histoire (en gardant des choix dans l'ambiance de l'époque)
+ * certains choix apparaissent ou disparaissent selon les caracs du perso
+
+4. selon le sujet et la période surtout les tous seront plus ou moins longs
+
+5. il y aura à peu près toujours des périodes "vides" avec événements aléatoires qui ont des effets limités sur le déroulement (comme dans Extremis). Simplement les événements historiques seront toujours bien plus importants (et à peu près toujours fixes en dates)
