@@ -1,5 +1,6 @@
 ### Musiques de crusader king
 
+* **Mariage avec Clothilde** : Royal marriage
 * Horns of Hattin and afternath (ajouté mais pas utilisé)
 * Krak des Chevaliers pour l'accompagnement général
 * Pilgrimage pour l'accompagnement doux (famille?)
