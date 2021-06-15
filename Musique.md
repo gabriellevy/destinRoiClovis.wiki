@@ -2,8 +2,9 @@
 
 * **Mariage avec Clothilde** : Royal marriage
 * Horns of Hattin and afternath (ajouté mais pas utilisé)
-* Krak des Chevaliers pour l'accompagnement général
+* Krak des Chevaliers pour l'**accompagnement général**
 * Pilgrimage pour l'accompagnement doux (famille?)
+* **Acompagnement de guerre** : Saladin besiege Jerusalem
 * March to holyland pour les aventures et conquêtes (ajouté mais pas utilisé)
 * Kingdom of Jerusalem pour la nostalgie et le grandiose christique
 * A king is dead pour la fin de partie si perdu ?
