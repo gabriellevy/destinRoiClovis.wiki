@@ -11,7 +11,7 @@
 * **La vie à la cour** : In taberna
 
 #### bof coorrect
-* **Accompagnement molasson** : A simple song for commoners,  Coeur de Lion, The franks, The holy sepulchre
+* **Accompagnement molasson** : A simple song for commoners,  Coeur de Lion, The franks, The holy sepulchre, The last crusade
 * **Acompagnement post conversion** : Journey to absolution
 
 #### Bien mais je sais pas trop quoi en faire
