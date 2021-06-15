@@ -7,7 +7,7 @@
 * **La vie à la cour** : In taberna
 
 #### bof coorrect
-* **Accompagnement molasson** : A simple song for commoners
+* **Accompagnement molasson** : A simple song for commoners,  Coeur de Lion
 
 #### Bien mais je sais pas trop quoi en faire
 * Crusaders pour un accompagnement standard
