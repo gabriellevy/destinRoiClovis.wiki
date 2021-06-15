@@ -6,5 +6,8 @@
 * A king is dead pour la fin de partie si perdu ?
 * **La vie à la cour** : In taberna
 
+#### bof coorrect
+* **Accompagnement molasson** : A simple song for commoners
+
 #### Bien mais je sais pas trop quoi en faire
 * Crusaders pour un accompagnement standard
