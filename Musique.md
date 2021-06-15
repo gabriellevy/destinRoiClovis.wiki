@@ -1,6 +1,8 @@
 ### Musiques de crusader king
 
-* Horns of Hattin and afternath pour l'accompagnement général (ajouté mais pas utilisé)
+* Horns of Hattin and afternath (ajouté mais pas utilisé)
+* Krak des Chevaliers pour l'accompagnement général
+* Pilgrimage pour l'accompagnement doux (famille?)
 * March to holyland pour les aventures et conquêtes (ajouté mais pas utilisé)
 * Kingdom of Jerusalem pour la nostalgie et le grandiose christique
 * A king is dead pour la fin de partie si perdu ?
@@ -8,6 +10,7 @@
 
 #### bof coorrect
 * **Accompagnement molasson** : A simple song for commoners,  Coeur de Lion
+* **Acompagnement post conversion** : Journey to absolution
 
 #### Bien mais je sais pas trop quoi en faire
 * Crusaders pour un accompagnement standard
