@@ -1,0 +1,1 @@
+En 511, Clovis meurt à Paris, il est inhumé auprès de Sainte-Geneviève. La loi salique qui régissait les coutumes franques excluait les femmes à la succession. Ainsi, comme le voulait la tradition, le royaume fut partagé entre les quatre fils de Clovis. L'unité mérovingienne était perdue et les territoires ainsi formés allaient se défier pendant des années.
