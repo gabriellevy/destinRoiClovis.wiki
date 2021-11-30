@@ -1,8 +1,8 @@
 On prend une situation historique réelle avec comme personnage centrale un Roi ou autre personnage historique important 👍 
 
-1. on le définit avec des traits de type Extremis plus d'autres supplémentaires adaptés à l'histoire qu'on beut raconter.
+1. on le définit avec des traits de type Extremis plus d'autres supplémentaires adaptés à l'histoire qu'on veut raconter.
 
-2. On crée un tronc principal historique avec quelques objectifs historiques (max 5) à atteindre pour gagner. Ce tronc doit être réussi si on se contente de suivre l'histoire.
+2. On crée un tronc principal historique avec quelques objectifs historiques (max 5) à atteindre pour gagner. Ce tronc sera forcément réussi si on se contente de suivre l'histoire (et la culture de l'époque).
 
 3. Mais une fois ce tronc réussi on débloque le mode expérimental où on peut : 
  * éditer (un peu) les caractéristique du perso principal et les objectifs à atteindre
